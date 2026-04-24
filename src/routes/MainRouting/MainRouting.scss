@@ -1,0 +1,108 @@
+.app {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+
+  .sidenav-area {
+    width: 20%; 
+
+  }
+  .loading-banner {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  .main {
+    // margin-left: 1rem;
+    flex: 1;
+    // outline: 1px solid blue;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    //margin-left: 20%;
+    height: 100vh;
+    background-color: rgba(225, 225, 225, 0.321);
+    overflow-y: auto;
+    //position: relative;
+    //padding: 20px;
+    .main-nav {
+      display: flex;
+      align-items: center;
+      // padding: 0 20px;
+      justify-content: space-between;
+
+      .menu-icon {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        padding: 1rem;
+        cursor: pointer;
+      }
+    }
+
+    .main-contents {
+      padding: 20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .sidenav {
+      width: 50%; /* Sidebar width now is 70% for smaller screens */
+      left: -50%; /* Initially hidden */
+      &.open {
+        left: 0;
+      }
+
+      .close-icon {
+        display: block; /* Show close icon on mobile */
+      }
+    }
+
+    .main {
+      width: 100%;
+      margin-left: 0; /* Remove space for sidenav */
+
+      .main-nav {
+        .menu-icon {
+          display: block; /* Show menu icon on mobile */
+        }
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    .sidenav {
+      width: 70%; /* Sidebar takes full width on very small screens */
+      left: -70%; /* Initially hidden */
+      &.open {
+        left: 0;
+      }
+
+      .close-icon {
+        display: block; /* Show close icon */
+      }
+    }
+  }
+}

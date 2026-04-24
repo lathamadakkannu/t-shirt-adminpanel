@@ -1,0 +1,168 @@
+.sidenav{
+    height: 100vh;
+    
+    .sidenav-container{
+        padding: 15px 10px ;
+        
+    .sidenav-data{
+        height: calc(100vh - 100px);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .sidenav-lists , .sidenav-logout{
+          .sidenav-list{
+              display: flex;
+              align-items: center;
+              color: var(--sidemenu-icon-color);
+              text-decoration: none;
+              padding: 8px;
+              border-radius: 10px;
+              margin-bottom: 5px;
+              font-size: .9rem;
+              font-weight: 400;
+              width: 100%;
+              gap: 25px;
+              cursor: pointer;
+
+              svg {
+                font-size: 1.2rem;
+                color: var(--sidemenu-icon-color);
+                font-weight: 700;
+              }
+          
+              p {
+                margin-left: 10px;
+              }
+          }
+
+          .sidenav-list:hover,.side-nav-dropdown-btn:hover {
+              background-color:var(--sidemenu-btn-hover);
+              color: var(--sidemenu-btn-hover-text)!important;
+              font-weight: 700;
+
+              svg {
+                color: var(--sidemenu-btn-hover-text)!important;
+              }
+
+              .s-tex{
+                svg {
+                    color: var(--sidemenu-btn-hover-text);
+                  }
+              }
+            }
+
+            .sidenav-list.active {
+              background-color:var(--sidemenu-btn-active);
+              color: var(--sidemenu-btn-active-text)!important;
+              font-weight: 700;
+
+              svg {
+                color: var(--sidemenu-btn-active-text)!important;
+              }
+
+              .s-tex{
+                svg {
+                    color: var(--sidemenu-btn-active-text);
+                }
+              }
+            }
+
+            .side-nav-dropdown-btn{
+              width: 100%;
+              align-items: center;
+              justify-content: space-between;
+              text-decoration: none;
+              border: none;
+              cursor: pointer;
+              display: flex;
+              align-items: center;
+              color: var(--text-color);
+              text-decoration: none;
+              padding: 8px;
+              border-radius: 10px;
+              margin-bottom: 5px;
+              font-size: .9rem;
+              font-weight: 400;
+              width: 100%;
+              gap: 20px;
+              background-color: transparent;
+        
+              .s-tex{
+                display: flex;
+                align-items: center;
+                gap: 12px;
+
+                svg {
+                  font-size: 1.2rem;
+                  color: var(--sidemenu-icon-color);
+                  font-weight: 700;
+                }
+              }
+            }
+
+            .dropdown-container {
+              display: none;
+              flex-direction: column;
+              padding-left: 10px;
+
+              .sidenav-list{
+                  display: flex;
+                  align-items: center;
+                  color: var(--text-color);
+                  text-decoration: none;
+                  padding: 8px;
+                  border-radius: 10px;
+                  margin-bottom: 5px;
+                  font-size: .9rem;
+                  font-weight: 400;
+                  width: 100%;
+                  gap: 20wpx;
+
+                  svg {
+                    font-size: 1.2rem;
+                    color: var(--sidemenu-icon-color);
+                    font-weight: 700;
+                  }
+              
+                  p {
+                    margin-left: 10px;
+                    color: var(--text-color);
+
+                  }
+              }
+            }
+            .active {
+              display: flex;
+
+            }          
+      }
+     
+      }
+
+    }
+    @media (max-width: 768px) {
+        width: 75%;
+        background-color: white;
+    }
+}
+
+.sidenav-lists {
+ 
+  overflow-y: auto; 
+  scroll-behavior: smooth;
+  &::-webkit-scrollbar {
+    width: 18px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+  
+  &::-webkit-scrollbar-thumb {
+    background-color:#828282;
+    border-radius: 20px;
+    border: 6px solid transparent;
+    background-clip: content-box;
+  }
+}
